@@ -1,26 +1,33 @@
-# Hi, I'm Marco 👋
+# Marco Paasche
 
-**I build data and LLM systems that turn messy business problems into working software.**
+Solutions Engineer at Scalewave in Madrid, building internal systems in Django for enterprise clients. I also run operations at Apta Skin, a personalized skincare startup in Mexico City.
 
-- 🛠️ **Solutions Engineer at Scalewave:** I design and ship enterprise process systems with Django.
-- 🧴 **Head of Operations at Apta Skin:** a personalized skincare startup in Mexico City.
-- 🎓 **BSc Data & Business Analytics at IE University** (Madrid), graduating July 2027. My thesis uses LLMs to diagnose badly framed business problems.
+Last year of Data & Business Analytics at IE University (graduating July 2027). My thesis is about using LLMs to spot when a business problem is badly framed, before anyone starts solving the wrong thing.
 
-Open to **Data / Analytics Engineering, Solutions Engineering and AI Engineering** internships and 2027 new-grad roles in Europe and the US.
+Most of what's here started because I needed it for something I was already doing.
 
-## Featured projects
+Looking for Data / Analytics Engineering, Solutions Engineering or AI Engineering roles, internships and 2027 new grad, in Europe or the US.
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**AI Clipping Agents**](https://github.com/Marcopaasche123/gta6-viral-agent) | Multi-agent pipeline that finds paid clipping campaigns, detects the best moments in multi-hour livestreams from audio + transcripts, and edits them into vertical shorts. 68 clips shipped to 5 paid campaigns in its first month. | Python · Claude API · FFmpeg · Whisper |
-| [**LLM Directory Scraper**](https://github.com/Marcopaasche123/llm-directory-scraper) | Turns any professional directory into clean, deduplicated data using a local LLM instead of CSS selectors, with resumable crawls and confidence-scored enrichment. | Python · Playwright · Ollama · SQLite |
-| [**Office Poker**](https://github.com/Marcopaasche123/office-poker) | Django admin app that runs a recurring office game: sessions, buy-ins, settlement checks and a leaderboard with ROI and hourly stats. | Django · Unfold · SQLite |
-| [**Mini RAG Assistant**](https://github.com/Marcopaasche123/mini_rag_assistant) | Upload a document, embed it and ask questions over it, with saved notes. | Streamlit · ChromaDB · OpenAI |
+## Projects
+
+**[AI Clipping Agents](https://github.com/Marcopaasche123/gta6-viral-agent)**
+I got into clipping GTA 6 streams for paid campaigns and automated most of the work. It finds the campaigns, picks the best moments out of multi-hour streams and cuts them into vertical shorts. 68 clips submitted to 5 campaigns in the first month.
+`Python` `Claude API` `FFmpeg` `Whisper`
+
+**[LLM Directory Scraper](https://github.com/Marcopaasche123/llm-directory-scraper)**
+Built it to map dermatologists in Mexico for Apta Skin. Instead of writing selectors for every site, a local LLM reads each page and pulls out the data.
+`Python` `Playwright` `Ollama` `SQLite`
+
+**[Office Poker](https://github.com/Marcopaasche123/office-poker)**
+We play poker at the office, so I made an app to log buy-ins and cash-outs, settle up, and see who's actually winning per hour.
+`Django` `Unfold` `SQLite`
+
+**[Mini RAG Assistant](https://github.com/Marcopaasche123/mini_rag_assistant)**
+My first RAG project. Upload a file and ask it questions.
+`Streamlit` `ChromaDB` `OpenAI`
 
 ## Stack
 
-**Data:** Python, SQL, pandas, NumPy · **Apps:** Django, Streamlit · **AI:** Claude & OpenAI APIs, RAG, local LLMs (Ollama), Whisper · **Tools:** Git, Playwright, FFmpeg
+Python, SQL, Django, pandas, Streamlit, Playwright, Claude and OpenAI APIs, Ollama, Git
 
-## Contact
-
-Based in Madrid and Mexico City · English & Spanish
+Madrid and Mexico City. English and Spanish.
