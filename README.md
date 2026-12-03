@@ -28,4 +28,4 @@ My first RAG project. Upload a file and ask it questions.
 
 Python, SQL, Django, pandas, Streamlit, Playwright, Claude and OpenAI APIs, Ollama, Git
 
-Madrid and Mexico City. English and Spanish.
+Madrid, Mexico City and Austin. English and Spanish.
