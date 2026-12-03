@@ -6,8 +6,6 @@ Last year of Data & Business Analytics at IE University (graduating July 2027). 
 
 Most of what's here started because I needed it for something I was already doing.
 
-Looking for Data / Analytics Engineering, Solutions Engineering or AI Engineering roles, internships and 2027 new grad, in Europe or the US.
-
 ## Projects
 
 **[AI Clipping Agents](https://github.com/Marcopaasche123/gta6-viral-agent)**
