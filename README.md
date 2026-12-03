@@ -4,7 +4,7 @@ Solutions Engineer at Scalewave in Madrid, building internal systems in Django f
 
 Last year of Data & Business Analytics at IE University (graduating July 2027). My thesis is about using LLMs to spot when a business problem is badly framed, before anyone starts solving the wrong thing.
 
-Most of what's here started because I needed it for something I was already doing.
+Most of what's public here started because I needed it for something I was already doing.
 
 ## Projects
 
