@@ -6,7 +6,7 @@ Last year of Data & Business Analytics at IE University (graduating July 2027). 
 
 Most of what's public here started because I needed it for something I was already doing.
 
-## Projects
+## Public Projects
 
 **[AI Clipping Agents](https://github.com/Marcopaasche123/gta6-viral-agent)**
 I got into clipping GTA 6 streams for paid campaigns and automated most of the work. It finds the campaigns, picks the best moments out of multi-hour streams and cuts them into vertical shorts. 68 clips submitted to 5 campaigns in the first month.
